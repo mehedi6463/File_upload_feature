@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple drag and drop image uploader."
+    />
+    <title>Drag &amp; Drop Image Uploader</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="rule" aria-hidden="true"></div>
+        <h1 id="page-title">Drag &amp; Drop<br />Image Uploader</h1>
+      </section>
+
+      <section class="upload-card" aria-labelledby="upload-title">
+        <h2 id="upload-title">Upload your File :</h2>
+        <label class="drop-zone" for="image-file">
+          <input hidden
+            id="image-file"
+            class="file-input"
+            type="file"
+            accept="image/jpeg,image/png"
+            aria-describedby="upload-instructions file-types"
+          />
+          <svg
+            class="upload-icon"
+            viewBox="0 0 48 48"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path
+              d="M16 5h24a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"
+              fill="currentColor"
+              opacity=".8"
+            />
+            <path
+              d="M8 11v28h28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V15a4 4 0 0 1 4-4Z"
+              fill="currentColor"
+            />
+            <circle cx="21" cy="16" r="3" fill="white" />
+            <path d="m15 31 7-8 5 5 4-4 8 7H15Z" fill="white" />
+          </svg>
+          <span class="drop-title" id="upload-instructions">Drag &amp; Drop</span>
+          <span class="browse-line">or </span>
+          <button class="browse-text" type="button">browse</button>
+          <span class="file-types" id="file-types">Supports: JPEG, JPG, PNG</span>
+        </label>
+      </section>
+    </main>
+  </body>
+</html>
