@@ -82,6 +82,9 @@ h1 {
   border-color: #1682dc;
   background: #f7fbff;
 }
+.drop-zone.active {
+  border: 2px solid #1682dc;
+}
 
 .file-input {
   position: absolute;
