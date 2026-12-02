@@ -86,6 +86,13 @@ h1 {
   border: 2px solid #1682dc;
 }
 
+.preview-image {
+  width: 400px;
+  height: 320px;
+  max-width: 100%;
+  object-fit: cover;
+}
+
 .file-input {
   position: absolute;
   z-index: 1;
